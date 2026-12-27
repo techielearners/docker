@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to DevOps Course</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <main class="card">
+    <div class="eyebrow">LEARN • BUILD • AUTOMATE</div>
+    <h1>Welcome to <span>DevOps Course</span></h1>
+    <p class="intro">Your journey from fundamentals to real-world DevOps starts here.</p>
+    <h2>Topics</h2>
+    <ol class="topics">
+      {% for topic in topics %}
+      <li><span class="number">{{ forloop.counter|stringformat:"02d" }}</span>{{ topic }}<span class="arrow">↗</span></li>
+      {% endfor %}
+    </ol>
+    <footer><i></i> BY SWETHA <i></i></footer>
+  </main>
+  <p class="tagline">BUILD SKILLS. SHIP WITH CONFIDENCE.</p>
+</body>
+</html>
